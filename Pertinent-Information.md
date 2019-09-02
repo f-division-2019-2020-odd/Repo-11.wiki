@@ -47,3 +47,54 @@ For complete Process Refer This Link: https://www.instructables.com/id/Universal
 * Pipes
 * Glass with water<br/><br/>
 For complete Process Refer This Link: https://youtu.be/CbGrjhDtLGw
+### 4. Arduino Powered Dixie Cup Crusher
+![](https://cdn.instructables.com/FS7/T3D8/IWCFE0AY/FS7T3D8IWCFE0AY.LARGE.jpg?auto=webp&frame=1&width=933&height=1024&fit=bounds)<br/>
+**Components:**<br/>
+Equipment needed for this project:
+
+* Computer with Solidworks software
+* 3D Printer (Makerbot model was used for this project)
+* Phillips head screwdriver
+* Set of wrenches
+* Drill and jobbers drill-bits
+* Hack Saw
+* Miter Saw (optional for square cuts) or handsaw
+* Table Saw (used to cut plywood to size)
+* Welder (used to weld nuts to metal plate)
+* Drill-press with proper bits to cut steel plate
+* Spray paint (used for cosmetic reasons)
+
+Material Used for this project:
+
+* Arduino Uno & Breadboard
+* The black box included in our Makecourse kit (optional)
+* 9 volt reversible DC motor
+* Male to male jumper wires
+* Female to female jumper wires
+* H-Bridge for Arduino
+* Push button (used on breadboard)
+* 3D printed gears
+* gorilla glue
+* 1/2" HSS drill bit (used to drill holes in steel plate)
+* 5/16" HSS drill bit (used to drill additional holes in steel plate)
+* Set of Alan keys
+* (2) 1/4" circular metal rods cut to 11"
+* (2) 1/4" circular all-thread rods cut to 16"
+* (1) 1/2" circular all-thread rod cut to 19"
+* (4) 1/2"-20 hex nuts
+* (8) 1/4"-20 hex nuts
+* (2) 1/2" plain washers
+* (8) 1/4" plain washers
+* (2) 1/2" split/lock washers
+* (2) 1/2" shaft collars equipped with set screws
+* (2) 1/2" shaft bearings
+* (1) 1/8" x 1/8" square rod cut to 3/4" (going to be used as shaft key)
+* (7) Drywall screws
+* (6) #8 x 1" sheet metal screws
+* (1) sheet of plywood cut to 24" x 14" x 1/8"
+* (2) 2" x 4" cut to 10"
+* (1) 4" x 4" cut to 8"
+* (1) 9 volt DC power source adapter
+* (1) 1 AC/DC wall adapter to power Arduino
+* (1) 3.5" x 4" x 1/8" steel plate<br/><br/>
+For complete Process Refer This Link: https://www.instructables.com/id/Arduino-Powered-Dixie-Cup-Crusher/
