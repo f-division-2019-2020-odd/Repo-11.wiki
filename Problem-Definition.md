@@ -13,7 +13,7 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 |6|Machine portable or not ? | Yes | O |
 |7|Storage for Crushed Cups| Yes, But any storage container could be used| F|
 |8| Manual or Automatic | Semi-Automatic| O |
-|9| When Would the machine be available| Before 1st Semester| C|
+|9| When Would the machine be available| Within 4 months| C|
 |10| Time to crush Each Cup| 5-10 secs based on hardness of material used| C|
 |11| Budget| Within Rs. 10000| C|
 |12| Is it safe| Yes| O|
