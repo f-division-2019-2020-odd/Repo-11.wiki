@@ -1,5 +1,5 @@
 # Problem Definition
-Need Statement
+## Need Statement
 A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEED TO BE CRUSHED AS TO DECREASE THE VOLUME OCCUPIED DURING TRANSPORTATION . DESIGN A LOW COST SOLUTION FOR THE SAME .
 ## Questions Asked
 
@@ -16,11 +16,12 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 |9| When Would the machine be available| Before 1st Semester| C|
 |10| Time to crush Each Cup| 5-10 secs based on hardness of material used| C|
 |11| Budget| Within Rs. 10000| C|
+|12| Is it safe| Yes| O|
 ## Identifying Objectives
 * The Machine should be cost effective.
 * It should be easy to use and Portable.
 * It should be durable.
-* It should crush More cups in lesser time.
+* It should be safe to use.
 
 |Objectives|Portable|Durable|Ease Of Usage|Pace|Total Score|
 | -- | -- | -- | -- |--|--|
