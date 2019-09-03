@@ -25,11 +25,11 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 
 |Objectives|Portable|Durable|Ease Of Usage|Pace|Safety|Total Score|
 | -- | -- | -- | -- |--|--|--|
-|Portable|***|1|0|1||0|2|
-|Durable|0|***|0|1|0|1|
-|Ease of Usage|1|1|***|1||0|3|
-|Pace|0|0|0|***|0|0|
-|Safety|1|1|1|1|***|4|
+|**Portable**|***|1|0|1||0|2|
+|**Durable**|0|***|0|1|0|1|
+|**Ease of Usage**|1|1|***|1||0|3|
+|**Pace**|0|0|0|***|0|0|
+|**Safety**|1|1|1|1|***|4|
 
 ### Ranking:
 * Safety
