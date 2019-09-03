@@ -17,6 +17,7 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 |10| Time to crush Each Cup| 5-10 secs based on hardness of material used| C|
 |11| Budget| Within Rs. 10000| C|
 |12| Is it safe| Yes| O|
+|13|Does it Work on Battery or electricity| Both, based on costumer's Choice. Battery could be handy during Power-cut. Battery would get charged when there's power.|O|
 ## Identifying Objectives
 * The Machine should be cost effective.
 * It should be easy to use and Portable.
