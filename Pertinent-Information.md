@@ -41,12 +41,15 @@ _TOOLS_
 For complete Process Refer This Link: https://www.instructables.com/id/Universal-Bottle-Crusher/
 ### 3. Hydraulic Press
 ![](https://user-images.githubusercontent.com/54404469/64133645-55b33400-cdf5-11e9-8605-a4c5f3be81e7.png)<br/>
-**Components:**<br/>
-* Wood
-* 4 syringes
-* Pipes
-* Glass with water<br/><br/>
-For complete Process Refer This Link: https://youtu.be/CbGrjhDtLGw
+**Components:**
+
+|No.|Components|Working Principle|
+|--|--|--|
+|1|Wood|Pascal's Principle on pressure|
+|2|4 syringes| |
+|3|Pipes| |
+|4|Glass with water| |
+For complete Process Refer This Link: 
 ### 4. Arduino Powered Dixie Cup Crusher
 ![](https://cdn.instructables.com/FS7/T3D8/IWCFE0AY/FS7T3D8IWCFE0AY.LARGE.jpg?auto=webp&frame=1&width=933&height=1024&fit=bounds)<br/>
 **Components:**<br/>
