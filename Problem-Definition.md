@@ -42,7 +42,7 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 * Pace 
 
 ### Problem Definition 1.1
-Design a machine, which is easy and safe to use and portable. It should be able to survive rough handling. It should consume less time for functioning.
+Design a machine, which is easy and safe to use and portable. It should be able to survive rough handling. It should consume less time for functioning. The machine should maintain a continuous power supply despite power cut. 
 
 ## Identifying Constraints
 * It should crush atleast 3 cups at a time.
@@ -51,7 +51,7 @@ Design a machine, which is easy and safe to use and portable. It should be able 
 * It should be ready within next 4 months
 
 ### Problem Definition 1.2
-Design a machine, which is easy to use and portable. It should be able to survive rough handling. It should crush atleast 3 Cups at a time, and take less than 10 secs to crush each cup. Maintain the expenditure below Rs.10000. 
+Design a machine, which is easy to use and portable. It should be able to survive rough handling. The machine should maintain a continuous power supply despite power cut. It should crush atleast 3 Cups at a time, and take less than 10 secs to crush each cup. Maintain the expenditure below Rs.10000. 
 
 ## Identifying Functions
 * It should be able to Crush both Plastic and Paper cups.
