@@ -58,4 +58,4 @@ Design a machine, which is easy to use and portable. It should be able to surviv
 * It should have a container for storage of crushed cups.
 
 ### Problem Definition 1.3
-Design a machine, which is easy to use and portable. It should be able to survive rough handling. It should crush atleast 3 Cups at a time, and take less than 10 secs to crush each cup. Maintain the expenditure below Rs.10000. It should be able to crush both plastic and paper cups. Also ensure a container to store the crushed cups. This machine should be ready within 4 months.
+Design a machine, which is easy to use and portable. It should be able to survive rough handling. The machine should maintain a continuous power supply despite power cut. It should crush atleast 3 Cups at a time, and take less than 10 secs to crush each cup. Maintain the expenditure below Rs.10000. It should be able to crush both plastic and paper cups. Also ensure a container to store the crushed cups. This machine should be ready within 4 months.
