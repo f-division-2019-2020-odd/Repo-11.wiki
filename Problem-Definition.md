@@ -24,19 +24,21 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 * It should be durable.
 * It should be safe to use.
 
-|Objectives|Portable|Durable|Ease Of Usage|Pace|Safety|Total Score|
-| -- | -- | -- | -- |--|--|--|
-|**Portable**|***|1|0|1||0|2|
-|**Durable**|0|***|0|1|0|1|
-|**Ease of Usage**|1|1|***|1||0|3|
-|**Pace**|0|0|0|***|0|0|
-|**Safety**|1|1|1|1|***|4|
+|Objectives|Portable|Durable|Ease Of Usage|Pace|Safety|Continuous Power Supply|Total Score|
+| -- | -- | -- | -- |--|--|--|--|
+|**Portable**|***|1|0|1||0|0|2|
+|**Durable**|0|***|0|1|0|1|2|
+|**Ease of Usage**|1|1|***|1||0|1|4|
+|**Pace**|0|0|0|***|0|0|0|
+|**Safety**|1|1|1|1|***|1|5|
+|**Continuous Power Supply**|1|0|0|1|0|***|2|
 
 ### Ranking:
 * Safety
 * Ease of Usage
 * Portable
 * Durable
+* Continuous Power Supply
 * Pace 
 
 ### Problem Definition 1.1
