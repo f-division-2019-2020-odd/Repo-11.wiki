@@ -21,8 +21,7 @@ _**Attrition** – It is a term applied to the reduction of materials by scrubbi
 _**Shear** – It consists of a trimming or cleaving action rather than the rubbing action associated with attrition. Shear is usually combined with other methods. For example, single roll crushers employ shear together with impact and compression. Shear crushing is normally called for under the conditions when material is somewhat friable or when a relatively coarse product is desired. It is usually employed for primary crushing with a reduction ratio of 6 to 1._
 
 _**Compression** – As the name implies, crushing by compression is done between two surfaces, with the work being done by one or both surfaces. Jaw crushers using this method of compression are suitable for reducing extremely hard and abrasive materials. However, some jaw crushers employ attrition as well as compression and are not as suitable for abrasive materials since the rubbing action accentuates the wear on crushing surfaces. As a mechanical reduction method, compression is to be used if the material is hard and tough, if the material is abrasive, if the material is not sticky, and where the finished product is to be relatively coarse._
-## 1. What kind of information are To be searched?
-Youtube videos
+
 ## Existing Solutions
 ### 1. SHREDDING MACHINE
 ![](https://user-images.githubusercontent.com/54404469/64132588-775ced00-cdee-11e9-97e3-579ada4c4fab.png)<br/>
