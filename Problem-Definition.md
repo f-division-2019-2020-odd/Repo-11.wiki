@@ -24,12 +24,12 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 * It should be durable for rough handling and excess use.
 * It should be safe to use.
 
-|Objectives|Portable|Durable|Ease Of Usage|Pace|Safety|Continuous Power Supply|Total Score|
+|Objectives|Portable|Durable|Ease Of Usage|More cups in lesser time|Safety|Continuous Power Supply|Total Score|
 | -- | -- | -- | -- |--|--|--|--|
 |**Portable**|***|1|0|1||0|0|2|
 |**Durable**|0|***|0|1|0|1|2|
 |**Ease of Usage**|1|1|***|1||0|1|4|
-|**Pace**|0|0|0|***|0|0|0|
+|**More cups in lesser time**|0|0|0|***|0|0|0|
 |**Safety**|1|1|1|1|***|1|5|
 |**Continuous Power Supply**|1|0|0|1|0|***|2|
 
@@ -39,7 +39,7 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 * Portable
 * Durable
 * Continuous Power Supply
-* Pace 
+* More cups in lesser time
 
 ### Problem Definition 1.1
 Design a machine, which is easy and safe to use and portable. It should be able to survive rough handling. It should consume less time for functioning. The machine should maintain a continuous power supply despite power cut. 
