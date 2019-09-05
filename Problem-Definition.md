@@ -5,7 +5,7 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 
 | No | Question | Answer | O/C/F |
 | -- | -- | -- | -- |
-| 1 | What does the machine do| Crush Cups| F|
+| 1 | What does the machine do| Crush Cups in first stage and cuts into pieces in second stage.| F|
 | 2 | Is it Cost effective ? | Yes | O |
 |3| How many cups should your machine crush at a time?| Atleast 3 | C|
 |4| Easy to Use? | Yes | O |
