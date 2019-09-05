@@ -21,7 +21,7 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 ## Identifying Objectives
 * The Machine should be cost effective.
 * It should be easy to use and Portable.
-* It should be durable.
+* It should be durable for rough handling and excess use.
 * It should be safe to use.
 
 |Objectives|Portable|Durable|Ease Of Usage|Pace|Safety|Continuous Power Supply|Total Score|
