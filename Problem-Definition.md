@@ -23,7 +23,7 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 
 * It should be easy to use and handle.
 * It should be easy to move.
-* It should be durable for rough handling and excess use.
+* It should be rugged enough to work for long hours.
 * It should be safe to use.
 
 |Objectives|Portable|Rugged for excess use|Ease Of Usage|Safety|Total Score|
@@ -40,23 +40,21 @@ A CANTEEN IS PLANNING TO SEND IT’S USED CUPS TO A RECYCLED PLANT. THE CUPS NEE
 * Rugged for excess use
 
 ### Problem Definition 1.1
-Design a machine to crush plastic and paper cups, which is safe, easy to use and portable. It should be able to survive rough handling. It should consume less time for functioning. 
+Design a machine to crush plastic and paper cups, which is safe, easy to use and portable. It should be rugged enough t o work for long hours.
 
 ## Identifying Constraints
-* It should crush atleast 3 cups at a time.
+* 
 * It should consume less than 10 secs to crush each cup.
-* Expenditure should be less than Rs. 5000.
-* It should be ready within next 4 months.
+* It's cost shouldn't exceed Rs. 5000.
 
 ### Problem Definition 1.2
 Design a machine to crush plastic and paper cups, which is safe, easy to use and portable. It should be able to survive rough handling. It should crush atleast 3 Cups at a time, and take less than 10 secs to crush each cup. Maintain the expenditure below Rs.5000. 
 
 ## Identifying Functions
+* It should crush multiple cups at a time
 * It should be able to Crush both Plastic and Paper cups.
-* It should have a container for storage of crushed cups.
-* It should have a sensor that detects cups to start the machine.
-* It should be programmed to speak instructions to user. 
-* The grooves should hold the cups until they direct them exactly into the crusher.
+* It should detect a cup to start the machine.
+* It should be able to guide the user.
 
 ### Problem Definition 1.3
 Design a machine to crush plastic and paper cups, which is safe, easy to use and portable. It should be able to survive rough handling. It should crush atleast 3 Cups at a time, and take less than 10 secs to crush each cup. Maintain the expenditure below Rs.5000. It should be able to crush both plastic and paper cups. Also ensure a container to store the crushed cups. It should be programmed to speak instructions to user. This machine should be ready within 4 months (starting from September).
