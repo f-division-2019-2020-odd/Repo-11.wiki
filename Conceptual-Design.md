@@ -1,5 +1,6 @@
 # Conceptual Design 
-Formulation of the problem definition by listing objectives, constraints, and functions.
+## Formulation of the problem definition by listing objectives, constraints, and functions.
+
 Design a machine to crush plastic and paper cups, which is safe, easy to use and portable.It should be rugged enough to work for long hours. It should crush multiple cups at a time, and take minimum time to crush each cup. Cost shouldn't exceed Rs.5000. It should detect a cup to start the machine. It should be able to crush both plastic and paper cups. Also ensure a container to store the crushed cups.It should be able to guide the user.
 
 |Input|Output|
@@ -23,7 +24,11 @@ Functions of Cup Crushing Machine
 
 ![](https://user-images.githubusercontent.com/54404469/64915932-21922880-d790-11e9-9c80-023b0f86a29e.png)
 
-Morphological Chart
+## Glass Box Representation
+
+![](https://user-images.githubusercontent.com/54404469/64916079-9155e280-d793-11e9-9474-c9ae80e65b12.png)
+
+## Morphological Chart
 
 |Function|Mean1|Mean2|Mean3|
 |--|--|--|--|
