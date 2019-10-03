@@ -35,4 +35,17 @@ Functions of Cup Crushing Machine
 |1.Cup Sensing|Ultrasonic sensor|IR Sensor|Laser Sensor|
 |2.Crushing Cups|Shredding Machine|Roller|Protruding Spikes| 
 |3.Alerting The User|Voice Alert|Digital Screen|Beep|
-|4.Dispensing Cups|Box Storage|Hinge-Type Direct Output| |
+|4.Dispensing Cups|Box Storage|Hinge-Type Direct Output| 
+
+## Generated Designs
+### Design 1:
+![](https://user-images.githubusercontent.com/54404469/66107867-ed679600-e5de-11e9-919c-3ad931214eae.jpg)
+
+### Design 2:
+![](https://user-images.githubusercontent.com/54404469/66108476-4ab01700-e5e0-11e9-9dc7-681936c1de72.jpg)
+
+### Design 3
+![](https://user-images.githubusercontent.com/54404469/66108545-73d0a780-e5e0-11e9-943c-7f7459cc1a42.jpg)
+
+### Design 4
+![](https://user-images.githubusercontent.com/54404469/66108592-88ad3b00-e5e0-11e9-926d-fd576621125d.jpg)
