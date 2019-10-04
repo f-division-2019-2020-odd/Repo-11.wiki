@@ -58,3 +58,47 @@
 | |Automatic|+|Cup will get fully crushed. Spikes and Shredder blades cover more area to completely crush cups. Also a sensor in storage bin indicates when the bin is full. Also the piston-like system converts rotatory motion of DC Motor into translatory motion for 1st stage of crushing cups.|
 | |Portable|-|Due to use of many equipments, machine becomes heavier than other designs.|
 | |Rugged for Excess use|-|Many points for cups to get stuck. Makes it less reliable for excess use|
+
+## Clustering of sub-function and functions in to sub system
+### Glass box
+![](https://user-images.githubusercontent.com/54404469/66172507-95c23c80-e669-11e9-8b10-76cb5c1243c8.png)
+### Function tree
+![](https://user-images.githubusercontent.com/54404469/66172539-aecaed80-e669-11e9-9e76-9302be780de6.png)
+## Identified Sub-Systems
+|S.No|Sub-System|
+|--|--|
+|1.|Initialisor(Sensor+Beep)|
+|2.|Cup Crusher(Crusher Block+Shredder Blade)|
+|3.|Termination(Beep+Timer+Sensor)|
+## Sub-System interaction
+Interaction details
+
+* Material interactions: Solid. No change in the state from one subsystem to other.
+
+* Energy interactions: Electric energy converted to mechanical energy. Rotational motion of the motor is converted into transnational motion in the piston.
+
+* Data interactions: Signals such as a beep to indicate Start/End of crushing process and for indicating ful storage in Storage Box.
+
+* Spatial interactions: Geometrical dimensions, proper working of the model, tolerance to harsh conditions.
+
+### Initialisor
+|Interaction|Sense a Cup|Alert Initialisation|
+|--|--|--|
+|Energy|Yes|Yes|
+|Data|Yes|Yes|
+|Material|Yes|No|
+|Spatial|Yes|Yes|
+### Cup Crusher
+|Interaction|Crushing Cup|Cup Movement|
+|--|--|--|
+|Energy|Yes|No|
+|Data|No|No|
+|Material|Yes|Yes|
+|Spatial|Yes|Yes|
+### Termination
+|Interaction|Sense No Activity|Alert Termination|Shut Down Machine|Alert Full Storage|
+|--|--|--|--|
+|Energy|Yes|Yes|Yes|Yes|
+|Data|Yes|Yes|Yes|Yes|
+|Material|No|No|Yes|Yes|
+|Spatial|Yes|Yes|Yes|
