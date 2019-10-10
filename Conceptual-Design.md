@@ -22,11 +22,11 @@ Functions of Cup Crushing Machine
 
 ## Function Tree
 
-![](https://user-images.githubusercontent.com/54404469/64915932-21922880-d790-11e9-9c80-023b0f86a29e.png)
+![](https://user-images.githubusercontent.com/54404469/66544231-2fe82000-eb55-11e9-8a23-bf3fc2b0eeed.png)
 
 ## Glass Box Representation
 
-![](https://user-images.githubusercontent.com/54404469/64916079-9155e280-d793-11e9-9474-c9ae80e65b12.png)
+![](https://user-images.githubusercontent.com/54404469/66544160-f8797380-eb54-11e9-8e14-75d2a6e8cb01.png)
 
 ## Morphological Chart
 
