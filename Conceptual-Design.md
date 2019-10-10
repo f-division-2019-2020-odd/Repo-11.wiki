@@ -48,4 +48,4 @@ Functions of Cup Crushing Machine
 ![](https://user-images.githubusercontent.com/54404469/66108545-73d0a780-e5e0-11e9-943c-7f7459cc1a42.jpg)
 
 ### Design 4
-![](https://user-images.githubusercontent.com/54404469/66108592-88ad3b00-e5e0-11e9-926d-fd576621125d.jpg)
+![](https://user-images.githubusercontent.com/54404469/66538681-13db8300-eb43-11e9-9e52-d715fbe824a8.png)
