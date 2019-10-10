@@ -123,6 +123,6 @@ Interaction details
 |DC Motor(x3)|750|
 |Wood|500|
 |Shredder Blades(x5)|1000|
-|Beep|50|
+|Buzzer|50|
 |Rod(Steel)(x2)|600|
 |Total|4530|
