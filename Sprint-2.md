@@ -1,0 +1,45 @@
+# Subsystem-
+sensor
+
+# Fabrication Plan-
+IR sensors are used to sense the inserting and crushing of cups
+
+# Interaction aspects Details-
+Data interaction-
+
+Energy interaction-
+
+# Program-
+    void setup() {
+    pinMode(9, INPUT);
+    pinMode(8, OUTPUT);
+    pinMode(10, OUTPUT);
+    Serial.begin(9600);
+  // put your setup code here, to run once:
+
+}
+
+void loop() {
+   int ir=digitalRead(9); 
+  if(ir==0)
+  {
+    digitalWrite(10, HIGH);
+    digitalWrite(8, LOW);
+  }
+  if(ir==1)
+  {
+    digitalWrite(10, LOW);
+    digitalWrite(8, HIGH);
+  }
+  // put your main code here, to run repeatedly:
+
+}
+
+
+# Subsystem Photos-
+
+
+# Functionality Plan-
+
+
+ 
