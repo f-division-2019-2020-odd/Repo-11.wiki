@@ -1,5 +1,5 @@
 # Subsystem-
-sensor
+IR sensor
 
 # Fabrication Plan-
 IR sensors are used to sense the inserting and crushing of cups
@@ -11,7 +11,6 @@ Energy interaction-
 
 # Program-
     void setup() {
-
     pinMode(9, INPUT);
 
     pinMode(8, OUTPUT);
@@ -19,19 +18,16 @@ Energy interaction-
     pinMode(10, OUTPUT);
 
     Serial.begin(9600);
-
-  // put your setup code here, to run once:
+ // put your setup code here, to run once:
 
 }
 
 void loop() {
-
    int ir=digitalRead(9); 
 
   if(ir==0)
 
   {
-
     digitalWrite(10, HIGH);
 
     digitalWrite(8, LOW);
@@ -41,13 +37,11 @@ void loop() {
   if(ir==1)
 
   {
-
     digitalWrite(10, LOW);
 
     digitalWrite(8, HIGH);
 
   }
-
   // put your main code here, to run repeatedly:
 
 }
@@ -55,7 +49,7 @@ void loop() {
 
 # Subsystem Photo-
 
-https://github.com/f-division-2019-2020-odd/Repo-11/blob/master/WhatsApp%20Image%202019-12-09%20at%2010.47.36%20PM.jpeg
+![image 3](https://github.com/f-division-2019-2020-odd/Repo-11/blob/master/WhatsApp%20Image%202019-12-09%20at%2010.47.36%20PM.jpeg)
 
 # Functionality Plan-
 
