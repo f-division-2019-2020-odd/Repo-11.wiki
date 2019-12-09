@@ -28,9 +28,9 @@ void loop() {
 
 }
 
-Subsystem Photos-
+# Subsystem Photos-
 
  
 
-Functionality Plans-
-***
+# Functionality Plans-
+
