@@ -33,7 +33,7 @@
 
 ## Concept Selected:
 ### Design 4:
-![](https://user-images.githubusercontent.com/54404469/66549682-76437c00-eb61-11e9-9ef7-77c1e9bfadce.png)
+
 
 ## Justifications
 |Design No.|Objective|Score Given|Justification|
