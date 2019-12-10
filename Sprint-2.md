@@ -56,8 +56,6 @@ void loop() {
 
 # Subsystem Photo-
 
-![image 3](https://github.com/f-division-2019-2020-odd/Repo-11/blob/master/WhatsApp%20Image%202019-12-09%20at%2010.47.36%20PM.jpeg)
-
-# Functionality Plan-
+![image 3](https://github.com/f-division-2019-2020-odd/Repo-11/blob/master/WhatsApp%20Image%202019-12-09%20at%2010.47.36%20PM.jpe
 
  
