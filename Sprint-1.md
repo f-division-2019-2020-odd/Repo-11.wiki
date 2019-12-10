@@ -12,13 +12,16 @@
 
 # Interaction Aspects Of Details- 
 
-|--|--|
 
-|Energy:Electricity|Energy:Sound|
+### Cup Crusher
+|Interaction|Crushing Cup|Cup Movement|
+|--|--|--|
+|Energy|Yes|No|
+|Data|No|No|
+|Material|Yes|Yes|
+|Spatial|Yes|No|
+* Crushing Cup:To Start crushing the energy is needed so energy interaction involved to run the crushing process.Data interactions are involved for transmitting the signals.Material and Spacial interactions are involved during Crushing process.
 
-|Material:Plastic or Paper Cups|Material:Crushed Plastic or Paper Cups|
-
-|Data:Instructions |Data:Alert|
 
 # Program-
 void setup() {
