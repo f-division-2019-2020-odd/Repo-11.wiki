@@ -9,6 +9,16 @@ An LED is connected to Aurdino Mega to sense the cups
 IR sensors are used to detect the inserting of cups and crushing of cups
 
 # Interaction aspects Details-
+|Interaction|Sense a Cup|Alert Initialization|
+|--|--|--|
+|Energy|Yes|No|
+|Data|Yes|Yes|
+|Material|Yes|No|
+|Spatial|No|Yes|
+* Sensing a Cup: Involves signal transfer to start the machine. It also has to sense cups which involves material interaction. Energy is required to run the sensor
+* Alert Initialization: Sends a beep to indicate initialization, gets signal from sensor(Data Interaction).
+
+
 | SI.NO | Interaction | Subsystem 1 | Subsystem 2 |
 |--------|--------------------------|----------------|-------------|
 |   1   |Energy interaction |         |          |
