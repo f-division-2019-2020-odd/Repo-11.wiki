@@ -112,7 +112,7 @@ Interaction details
 * Shut Down Machine: Recieves signal from sensor to shut down(Energy and Data Interaction)
 * Alert Full Storage:Needs Material(Crushed cups) to be sensed to send signal (Trigger such as beep), this involves material and Data Interaction. Sensors run on energy supply, involving Energy interaction. 
 ## Geometric Layout:
-
+![###Design 4](https://github.com/f-division-2019-2020-odd/Repo-11/blob/master/Last%20Design%20(2).jpg)
 ## Component Hierarchy:
 |Material|Cost(Rs.)|
 |--|--|
