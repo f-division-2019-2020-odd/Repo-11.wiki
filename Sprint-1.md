@@ -21,7 +21,7 @@
 |Material|Yes|Yes|
 |Spatial|Yes|No|
 * Crushing Cup:To Start crushing the energy is needed so energy interaction involved to run the crushing process.Data interactions are involved for transmitting the signals.Material and Spacial interactions are involved during Crushing process.
-
+* Cup Movement:Movement of cup from insertion tube to crushing points and then crushed cups to storage involves material interaction.
 
 # Program-
 void setup() {
