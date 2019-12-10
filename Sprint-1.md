@@ -11,12 +11,12 @@
  Rack and Pinion
 
 # Interaction Aspects Of Details- 
-|SI.NO|interactions|sub system 1|subsystem 2|
-|--------------|--------------------|------------------|--------------------|
-|1|Energy interaction| | |
+|SI.NO|interactions|sub system |
+|--------------|--------------------|------------------|
+|1|Energy interaction| |
 |2|Data interaction| | |
-|3|Material interaction| | |
-|4|Spatial interaction| | |
+|3|Material interaction| | 
+|4|Spatial interaction| | 
 
 # Program-
 void setup() {
