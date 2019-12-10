@@ -13,8 +13,11 @@
 # Interaction Aspects Of Details- 
 
 |--|--|
+
 |Energy:Electricity|Energy:Sound|
+
 |Material:Plastic or Paper Cups|Material:Crushed Plastic or Paper Cups|
+
 |Data:Instructions |Data:Alert|
 
 # Program-
