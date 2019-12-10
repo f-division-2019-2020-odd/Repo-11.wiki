@@ -13,3 +13,8 @@
 
 # Flow Chart
 
+
+# Bill of materials
+
+|Si.no|Materials with which part is made|Description|Quantity|Fabrication|
+|-----|------------|----------|---------|---------|
