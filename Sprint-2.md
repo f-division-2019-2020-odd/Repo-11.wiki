@@ -10,6 +10,7 @@ IR sensors are used to detect the inserting of cups and crushing of cups
 
 # Interaction aspects Details-
 | SI.NO | Interaction | Subsystem 1 | Subsystem 2 |
+
 |   1   |Data interaction |         |          |
 
 # Program-
