@@ -11,12 +11,11 @@
  Rack and Pinion
 
 # Interaction Aspects Of Details- 
-|SI.NO|interactions|sub system |
-|--------------|--------------------|------------------|
-|1|Energy interaction|yes |
-|2|Data interaction| yes| 
-|3|Material interaction|yes | 
-|4|Spatial interaction|- | 
+
+|--|--|
+|Energy:Electricity|Energy:Sound|
+|Material:Plastic or Paper Cups|Material:Crushed Plastic or Paper Cups|
+|Data:Instructions |Data:Alert|
 
 # Program-
 void setup() {
