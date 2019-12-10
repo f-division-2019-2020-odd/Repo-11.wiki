@@ -13,10 +13,10 @@
 # Interaction Aspects Of Details- 
 |SI.NO|interactions|sub system |
 |--------------|--------------------|------------------|
-|1|Energy interaction| |
-|2|Data interaction| | |
-|3|Material interaction| | 
-|4|Spatial interaction| | 
+|1|Energy interaction|yes |
+|2|Data interaction| yes| 
+|3|Material interaction|yes | 
+|4|Spatial interaction|- | 
 
 # Program-
 void setup() {
