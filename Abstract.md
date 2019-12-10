@@ -1,0 +1,1 @@
+As per our need statement we designed a cup crushing machine by rack and pinion method which we named as Crash the cup thrash where a rack and pinion is connected to Dc motor.which is further connected to relay 
