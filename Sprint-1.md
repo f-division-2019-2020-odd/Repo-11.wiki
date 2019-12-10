@@ -55,5 +55,4 @@ void loop() {
 
 ![image 2](https://github.com/f-division-2019-2020-odd/Repo-11/blob/master/WhatsApp%20Image%202019-12-02%20at%204.30.36%20PM.jpeg?raw=true)
 
-# Functionality Plans-
 
