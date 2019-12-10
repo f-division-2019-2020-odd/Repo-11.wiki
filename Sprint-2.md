@@ -1,7 +1,11 @@
 # Subsystem-
-IR sensor
+
+Sensing of and storing of cups
 
 # Fabrication Plan-
+
+An LED is connected to Aurdino Mega to sense the cups
+
 IR sensors are used to detect the inserting of cups and crushing of cups
 
 # Interaction aspects Details-
@@ -10,7 +14,7 @@ Data interaction-
 Energy interaction-
 
 # Program-
-    void setup() {
+    void setup(){
     pinMode(9, INPUT);
 
     pinMode(8, OUTPUT);
@@ -52,6 +56,5 @@ void loop() {
 ![image 3](https://github.com/f-division-2019-2020-odd/Repo-11/blob/master/WhatsApp%20Image%202019-12-09%20at%2010.47.36%20PM.jpeg)
 
 # Functionality Plan-
-|
-|
+
  
